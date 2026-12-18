@@ -1,3 +1,7 @@
-# dgtsetup
+# DGT Board Setup Guide
 
-The DGT board setup guide now lives at https://richardpointer.com/dgtsetup/. This page forwards visitors there.
+A setup guide and checklist for running DGT electronic chessboards at a tournament, laid out for 16 boards split across two playing halls.
+
+Open it in your browser: https://rwpointer.github.io/dgtsetup/
+
+Developed by Richard Pointer · IO IA
